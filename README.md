@@ -1,18 +1,29 @@
-## Yō, I'm Tricyrtis 🐙
+# Yō, I'm Tricyrtis 👋
 
-Hi. I'm a high school student learning Rust and forcing things to work *my* way.
+Hi! I'm a high school student interested in programming, Linux, open source, and making things.
 
-Zero fear of breaking stuff.
+Currently learning Rust and building small projects. I like understanding how things work, experimenting, and occasionally breaking them in the process.
 
-Mostly AI-assisted. It writes the code fast, I just make sure it survives.
+**Mostly AI-assisted.** It writes code fast; I make sure it actually works.
 
 ## 💻 My Setup
 
-**OS:** CachyOS  
-**WM:** Niri   
-**Editor:** Micro & Zed
+- **OS:** CachyOS
+- **WM:** Niri
+- **Editors:** Micro & Zed
+- **Currently Learning:** Rust & Python
 
-## 🔗 Social Links
+## 🔨 Projects
+
+- [neko-translate](https://github.com/thetricyrtis/neko-translate) — A lightweight offline terminal translator.
+
+## 🎮 Interests
+
+- Linux & Open Source
+- Indie Games & Game Development
+- Storytelling & Visual Novels
+
+## 🔗 Around the Web
 
 <p align="left">
   <a href="https://anilist.co/user/thetricyrtis" target="_blank">
