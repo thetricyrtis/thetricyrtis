@@ -4,7 +4,7 @@ Hi! I'm a high school student interested in programming, Linux, open source, and
 
 Currently learning Rust and building small projects. I like understanding how things work, experimenting, and occasionally breaking them in the process.
 
-**Mostly AI-assisted.** It writes code fast; I make sure it actually works.
+Mostly AI-assisted. It writes code fast; I make sure it actually works.
 
 ## 💻 My Setup
 
