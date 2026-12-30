@@ -1,4 +1,4 @@
-# Yō, I'm Tricyrtis 👋
+# Yō, I'm Tricyrtis 🐙 
 
 Hi! I'm a high school student interested in programming, Linux, open source, and making things.
 
